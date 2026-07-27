@@ -12,9 +12,7 @@
 
 ## 🙋‍♀️ About Me
 
-Hey there! I'm **Eekshitha** — a passionate Full Stack Developer who loves building clean, impactful software and sharing knowledge with the world. Whether it's crafting sleek UIs or architecting robust backends, I bring creativity and precision to everything I build.
-
-I'm also an active content creator — sharing dev tips, tutorials, and tech insights across **YouTube**, **Medium**, and **Instagram**.
+Hey there! I'm Eekshitha — an AI Engineer with a full-stack foundation, passionate about building intelligent systems that actually solve real problems. From architecting multi-agent AI platforms to crafting the interfaces that make them usable, I bring both engineering rigor and product sense to everything I build.
 
 - 🔭 Currently building awesome full-stack projects
 - 📚 Always learning — currently diving deep into AI & Cloud
