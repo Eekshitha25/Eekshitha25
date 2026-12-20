@@ -1,8 +1,10 @@
+# 👋 Hi, I'm Eekshitha Gujjala
+
 <div align="center">
 
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Eekshitha!+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;Content+Creator+%26+Tech+Enthusiast+%F0%9F%92%A1;Building+the+future%2C+one+line+at+a+time!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%F0%9F%9A%80;Full-Stack+Developer+%F0%9F%92%BB;Building+Scalable+Applications;Turning+Ideas+Into+Working+Software)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Eekshitha25&color=blueviolet&style=for-the-badge&label=Profile+Views)](https://github.com/Eekshitha25)
 
@@ -12,19 +14,27 @@
 
 ## 🙋‍♀️ About Me
 
-Hey there! I'm Eekshitha — an AI Engineer with a full-stack foundation, passionate about building intelligent systems that actually solve real problems. From architecting multi-agent AI platforms to crafting the interfaces that make them usable, I bring both engineering rigor and product sense to everything I build.
+Hi, I'm Eekshitha — a Software Engineer passionate about building applications that solve real problems.
 
-- 🔭 Currently building awesome full-stack projects
-- 📚 Always learning — currently diving deep into AI & Cloud
-- 🎬 I make tech content to help devs level up their skills
-- ☕ Fueled by coffee, curiosity, and clean code
-- 🌍 Believer in open source and community-driven growth
+I enjoy working across the software development lifecycle, from designing intuitive interfaces and building backend services to integrating APIs and developing AI-powered features.
+
+My experience spans modern frontend technologies, full-stack development, and scalable application architecture. I focus on writing clean, maintainable code and building software that is reliable, accessible, and easy to use.
+
+**A few things I'm currently focused on:**
+
+- 🚀 Building full-stack applications with React, Next.js, TypeScript, and Node.js.
+- 🤖 Exploring AI integrations, LLM-powered applications, and intelligent workflows.
+- ⚡ Improving application performance, accessibility, and code quality.
+- ☁️ Expanding my knowledge of cloud technologies, system design, and software architecture.
+
+I believe good engineering is about more than writing code — it's about understanding problems and building solutions that work.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🎨 Frontend
+### 🎨 Frontend Development
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -33,44 +43,43 @@ Hey there! I'm Eekshitha — an AI Engineer with a full-stack foundation, passio
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### ⚙️ Backend
+### ⚙️ Backend & Databases
+
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
 
-### 🔧 Tools & DevOps
+### 🤖 AI & Development Tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
-## 📣 Find Me On
+## 💻 What I Enjoy Building
+
+- Scalable web applications with clean, maintainable architecture.
+- Full-stack products that combine great interfaces with reliable backend systems.
+- Reusable components and solutions that improve development efficiency.
+- AI-powered applications that make everyday tasks easier.
+- Accessible, responsive, and performance-focused user experiences.
+
+---
+
+## 📣 Connect With Me
 
 <div align="center">
 
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@EekshisWorld)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eekshitha-gujjala-6614442b5)
 [![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://eekshitha-portfolio.vercel.app/)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Eekshitha25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Eekshitha25&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eekshitha25&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" alt="Top Languages"/>
 
 </div>
 
@@ -80,26 +89,22 @@ Hey there! I'm Eekshitha — an AI Engineer with a full-stack foundation, passio
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Eekshitha25&theme=darkhub&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Eekshitha25&theme=darkhub&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-I'm always open to collaborating on interesting projects, discussing ideas, or just having a great conversation about tech!
+### 🤝 Always Open to Connecting!
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@EekshisWorld)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eekshitha-gujjala-6614442b5)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://eekshitha-portfolio.vercel.app/)
+I'm always happy to connect with fellow developers, exchange ideas, collaborate on interesting projects, and explore opportunities to build impactful software.
 
----
+**Thanks for visiting my profile!**
 
-*✨ "Code is poetry — write it beautifully." ✨*
+⭐ If you find something interesting in my repositories, feel free to leave a star.
 
-**Thanks for stopping by! Drop a ⭐ if you found something useful!**
+*Building with purpose. Learning every day. Growing with every commit.*
 
 </div>
